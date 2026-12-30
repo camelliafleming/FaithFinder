@@ -1,0 +1,11 @@
+Python libraries required to run FaithFinder
+
+pandas
+seaborn
+matplotlib
+numpy
+re
+joblib
+nltk
+ipywidgets
+sklearn

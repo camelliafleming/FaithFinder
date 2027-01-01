@@ -1,4 +1,4 @@
-id,table,abbreviation,language,version,info_text,info_url,publisher,copyright,copyright_info
+id,table_,abbreviation,language,version,info_text,info_url,publisher,copyright,copyright_info
 1,t_asv,ASV,english,American Standard-ASV1901,,http://en.wikipedia.org/wiki/American_Standard_Version,,Public Domain,
 2,t_bbe,BBE,english,Bible in Basic English,,http://en.wikipedia.org/wiki/Bible_in_Basic_English,,Public Domain,
 3,t_dby,DARBY,english,Darby English Bible,,http://en.wikipedia.org/wiki/Darby_Bible,,Public Domain,
